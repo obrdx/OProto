@@ -1,0 +1,40 @@
+{
+  "transport": "tcp",
+  "server": "127.0.0.1:9443",
+  "credential": "<RUN_OPROTO_KEYGEN_FOR_98_CHAR_CREDENTIAL>",
+  "listen": "127.0.0.1:1080",
+  "proxy_mode": "mixed",
+  "system_proxy": true,
+  "system_proxy_mode": "auto",
+  "system_proxy_bypass": [
+    "localhost",
+    "127.0.0.1",
+    "127.0.0.0/8",
+    "::1",
+    "10.0.0.0/8",
+    "172.16.0.0/12",
+    "192.168.0.0/16",
+    "169.254.0.0/16",
+    "*.local"
+  ],
+  "routing": {
+    "bypass_private": false,
+    "direct": [],
+    "block": []
+  },
+  "mux": "auto",
+  "max_links": 8,
+  "udp": "auto",
+  "quic_mode": "allow",
+  "memory_profile": "normal",
+  "udp_idle_seconds": 90,
+  "max_connections": 8192,
+  "stats_listen": "127.0.0.1:9092",
+  "shaping": {
+    "dynamic_record": true,
+    "min_record_size": 4096,
+    "max_record_size": 65400,
+    "padding_mode": "off"
+  },
+  "forwards": []
+}

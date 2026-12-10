@@ -1,0 +1,26 @@
+{
+  "transport": "auto",
+  "server": "127.0.0.1:9443",
+  "server_name": "oproto.local",
+  "credential": "<RUN_OPROTO_KEYGEN_FOR_98_CHAR_CREDENTIAL>",
+  "route_id": 1,
+  "grant_ref": 1,
+  "tls": {
+    "ca_path": "./ca.pem",
+    "certificate_path": "./client.pem",
+    "key_path": "./client.key"
+  },
+  "listen": "127.0.0.1:1080",
+  "proxy_mode": "mixed",
+  "system_proxy": true,
+  "system_proxy_mode": "auto",
+  "mux": "auto",
+  "max_links": 8,
+  "udp": "auto",
+  "quic_mode": "allow",
+  "stats_listen": "127.0.0.1:9092",
+  "shaping": {
+    "dynamic_record": true,
+    "padding_mode": "off"
+  }
+}

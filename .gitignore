@@ -1,0 +1,47 @@
+# OS & editor files
+.DS_Store
+**/.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# Secrets, keys, certificates, and generated runtime configs
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+secrets/
+run-demo/
+oproto-run/
+
+# Logs & temporary files
+*.log
+logs/
+tmp/
+temp/
+.tmp/
+.cache/
+
+# Go build outputs & test artifacts
+/bin/
+/dist/
+/build/
+/out/
+/oproto
+/oproto-client
+/oproto-server
+/oproto-keygen
+*.exe
+*.test
+*.out
+*.prof
+*.pprof
+coverage.out
+coverage.html
+vendor/

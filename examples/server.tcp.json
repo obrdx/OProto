@@ -1,0 +1,24 @@
+{
+  "transport": "tcp",
+  "listen": "0.0.0.0:9443",
+  "native_udp": true,
+  "memory_profile": "normal",
+  "udp_idle_seconds": 90,
+  "dial_timeout_seconds": 10,
+  "stats_listen": "127.0.0.1:9091",
+  "tcp_peers": [
+    {
+      "credential": "<RUN_OPROTO_KEYGEN_FOR_98_CHAR_CREDENTIAL>",
+      "targets": ["*:*"],
+      "deny_targets": [],
+      "allow_private": false,
+      "route_tag": "default-client"
+    }
+  ],
+  "shaping": {
+    "dynamic_record": true,
+    "min_record_size": 4096,
+    "max_record_size": 65400,
+    "padding_mode": "off"
+  }
+}
