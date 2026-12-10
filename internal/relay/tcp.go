@@ -9,7 +9,7 @@ import (
 	"net"
 	"sync"
 
-	"github.com/obrdx/OProto"
+	"github.com/obrdx/OProto/pkg/oproto"
 
 	"github.com/sagernet/sing/common/buf"
 	N "github.com/sagernet/sing/common/network"

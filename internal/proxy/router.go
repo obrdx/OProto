@@ -8,7 +8,7 @@ import (
 	"net/netip"
 	"strings"
 
-	oproto "github.com/obrdx/OProto"
+	"github.com/obrdx/OProto/pkg/oproto"
 )
 
 // RouteAction defines how the local proxy handles a target destination.

@@ -11,7 +11,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	oproto "github.com/obrdx/OProto"
+	"github.com/obrdx/OProto/pkg/oproto"
 )
 
 func startReloadWatcher(ctx context.Context, cfgPath string, store *oproto.TCPPeerStore) {

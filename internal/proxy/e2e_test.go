@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-package oproto_test
+package proxy_test
 
 import (
 	"bufio"
@@ -18,9 +18,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/obrdx/OProto"
 	"github.com/obrdx/OProto/internal/proxy"
 	"github.com/obrdx/OProto/internal/relay"
+	"github.com/obrdx/OProto/pkg/oproto"
 )
 
 type testClientDialer struct {

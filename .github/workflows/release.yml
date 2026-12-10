@@ -47,7 +47,7 @@ jobs:
             CGO_ENABLED=0 GOOS="$GOOS" GOARCH="$GOARCH" go build -trimpath -ldflags "$LDFLAGS" -o "${DIR}/oproto-client${EXT}" ./cmd/oproto-client
             CGO_ENABLED=0 GOOS="$GOOS" GOARCH="$GOARCH" go build -trimpath -ldflags "$LDFLAGS" -o "${DIR}/oproto-server${EXT}" ./cmd/oproto-server
             CGO_ENABLED=0 GOOS="$GOOS" GOARCH="$GOARCH" go build -trimpath -ldflags "$LDFLAGS" -o "${DIR}/oproto-keygen${EXT}" ./cmd/oproto-keygen
-            cp LICENSE README.md README.zh-CN.md USAGE.md PROTOCOL.md "$DIR/"
+            cp LICENSE README.md README.zh-CN.md docs/USAGE.md docs/PROTOCOL.md "$DIR/"
             if [ "$GOOS" = "windows" ]; then
               (cd "$STAGE" && zip -qr "assets/${PKG}.zip" "$PKG")
             else

@@ -7,7 +7,7 @@ package app
 import (
 	"context"
 
-	oproto "github.com/obrdx/OProto"
+	"github.com/obrdx/OProto/pkg/oproto"
 )
 
 func startReloadWatcher(_ context.Context, _ string, _ *oproto.TCPPeerStore) {

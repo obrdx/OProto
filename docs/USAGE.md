@@ -132,11 +132,11 @@ By default, running `oproto client`:
 
 ## Configuration Reference
 
-Complete example files live under [`examples/`](./examples):
-- [`examples/client.tcp.json`](./examples/client.tcp.json) — Native PSK TCP + Native UDP/UoT client
-- [`examples/server.tcp.json`](./examples/server.tcp.json) — Native PSK TCP + Native UDP server
-- [`examples/client.auto.json`](./examples/client.auto.json) — Dual QUIC (mTLS) + Native TCP failover client
-- [`examples/server.auto.json`](./examples/server.auto.json) — Dual QUIC + Native TCP server
+Complete example files live under [`examples/`](../examples):
+- [`examples/client.tcp.json`](../examples/client.tcp.json) — Native PSK TCP + Native UDP/UoT client
+- [`examples/server.tcp.json`](../examples/server.tcp.json) — Native PSK TCP + Native UDP server
+- [`examples/client.auto.json`](../examples/client.auto.json) — Dual QUIC (mTLS) + Native TCP failover client
+- [`examples/server.auto.json`](../examples/server.auto.json) — Dual QUIC + Native TCP server
 
 ### Key Client Fields (`client.json`)
 
@@ -166,7 +166,7 @@ Complete example files live under [`examples/`](./examples):
 ```bash
 go vet ./...
 go test -race ./...
-go test -bench=BenchmarkDemo -benchmem -run=^$ .
+go test -bench=BenchmarkDemo -benchmem -run=^$ ./internal/proxy
 ```
 
 Live multi-stream TCP throughput benchmark against a TCP echo/sink endpoint:
@@ -179,10 +179,10 @@ Live multi-stream TCP throughput benchmark against a TCP echo/sink endpoint:
 
 ## Go Library Usage
 
-Import `github.com/obrdx/OProto` directly in Go applications to embed OProto Native TCP, Native UDP, QUIC, or Dual transports (`NewTCPClient`, `ServeTCPWithOptions`, `NewClient`, `NewServer`, `NewDualClient`, `ParseShareURI`, `SetTimeFunc`, `SetMemoryProfile`).
+Import `github.com/obrdx/OProto/pkg/oproto` directly in Go applications to embed OProto Native TCP, Native UDP, QUIC, or Dual transports (`NewTCPClient`, `ServeTCPWithOptions`, `NewClient`, `NewServer`, `NewDualClient`, `ParseShareURI`, `SetTimeFunc`, `SetMemoryProfile`).
 
 ---
 
 ## License
 
-Licensed under the **GNU General Public License v3.0 or later** (`GPL-3.0-or-later`). See [LICENSE](./LICENSE).
+Licensed under the **GNU General Public License v3.0 or later** (`GPL-3.0-or-later`). See [LICENSE](../LICENSE).

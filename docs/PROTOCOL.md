@@ -2,7 +2,7 @@
 
 OProto is a high-performance, multiplexed, authenticated proxy transport protocol engineered for low-latency TCP and Full Cone NAT (NAT 1) UDP forwarding across lossy or UDP-restricted networks.
 
-This document specifies the OProto v1 wire contract implemented by `github.com/obrdx/OProto`.
+This document specifies the OProto v1 wire contract implemented by `github.com/obrdx/OProto/pkg/oproto`.
 
 ---
 

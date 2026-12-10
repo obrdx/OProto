@@ -11,7 +11,7 @@ import (
 	"os"
 	"strings"
 
-	oproto "github.com/obrdx/OProto"
+	"github.com/obrdx/OProto/pkg/oproto"
 )
 
 // RunURI implements `oproto uri [parse|encode]`.

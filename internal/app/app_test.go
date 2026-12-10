@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	oproto "github.com/obrdx/OProto"
+	"github.com/obrdx/OProto/pkg/oproto"
 	"github.com/obrdx/OProto/internal/proxy"
 	"github.com/obrdx/OProto/internal/relay"
 	"github.com/obrdx/OProto/internal/sysproxy"

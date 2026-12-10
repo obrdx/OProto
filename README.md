@@ -15,8 +15,8 @@ Multiplexed proxy transport protocol and standalone Go core for TCP and Full Con
 </p>
 
 <p>
-  <a href="PROTOCOL.md"><img src="https://img.shields.io/badge/Spec-PROTOCOL.md-0ea5e9?style=flat-square&logo=readthedocs&logoColor=white" alt="Protocol Spec"></a>
-  <a href="USAGE.md"><img src="https://img.shields.io/badge/Usage-USAGE.md-0ea5e9?style=flat-square&logo=readthedocs&logoColor=white" alt="Usage Guide"></a>
+  <a href="docs/PROTOCOL.md"><img src="https://img.shields.io/badge/Spec-PROTOCOL.md-0ea5e9?style=flat-square&logo=readthedocs&logoColor=white" alt="Protocol Spec"></a>
+  <a href="docs/USAGE.md"><img src="https://img.shields.io/badge/Usage-USAGE.md-0ea5e9?style=flat-square&logo=readthedocs&logoColor=white" alt="Usage Guide"></a>
   <a href="https://github.com/obrdx/oboard"><img src="https://img.shields.io/badge/Panel-obrdx%2Foboard-6366f1?style=flat-square&logo=github&logoColor=white" alt="OBoard"></a>
   <a href="https://github.com/obrdx/oboard-agent"><img src="https://img.shields.io/badge/Agent-obrdx%2Foboard--agent-6366f1?style=flat-square&logo=github&logoColor=white" alt="oboard-agent"></a>
 </p>
@@ -76,7 +76,7 @@ oproto sysproxy off
 
 ## Build from Source
 
-Requires Go 1.25 or later (`CGO_ENABLED=0`):
+Requires Go 1.26 or later (`CGO_ENABLED=0`):
 
 ```sh
 go build -o ./bin/oproto ./cmd/oproto
@@ -87,8 +87,8 @@ Dedicated role binaries (`cmd/oproto-client`, `cmd/oproto-server`, `cmd/oproto-k
 
 ## Documentation
 
-- [PROTOCOL.md](PROTOCOL.md) — Wire format, handshakes, record framing, Full Cone `PacketAddr`, and Share URI specification
-- [USAGE.md](USAGE.md) — Full CLI flags, JSON configuration reference, routing, benchmarks, and Go library usage
+- [docs/PROTOCOL.md](docs/PROTOCOL.md) — Wire format, handshakes, record framing, Full Cone `PacketAddr`, and Share URI specification
+- [docs/USAGE.md](docs/USAGE.md) — Full CLI flags, JSON configuration reference, routing, benchmarks, and Go library usage (`github.com/obrdx/OProto/pkg/oproto`)
 
 ## License
 

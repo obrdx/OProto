@@ -15,8 +15,8 @@
 </p>
 
 <p>
-  <a href="PROTOCOL.md"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE%E8%A7%84%E8%8C%83-PROTOCOL.md-0ea5e9?style=flat-square&logo=readthedocs&logoColor=white" alt="协议规范"></a>
-  <a href="USAGE.md"><img src="https://img.shields.io/badge/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E-USAGE.md-0ea5e9?style=flat-square&logo=readthedocs&logoColor=white" alt="使用说明"></a>
+  <a href="docs/PROTOCOL.md"><img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE%E8%A7%84%E8%8C%83-PROTOCOL.md-0ea5e9?style=flat-square&logo=readthedocs&logoColor=white" alt="协议规范"></a>
+  <a href="docs/USAGE.md"><img src="https://img.shields.io/badge/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E-USAGE.md-0ea5e9?style=flat-square&logo=readthedocs&logoColor=white" alt="使用说明"></a>
   <a href="https://github.com/obrdx/oboard"><img src="https://img.shields.io/badge/%E6%8E%A7%E5%88%B6%E9%9D%A2%E6%9D%BF-obrdx%2Foboard-6366f1?style=flat-square&logo=github&logoColor=white" alt="OBoard"></a>
   <a href="https://github.com/obrdx/oboard-agent"><img src="https://img.shields.io/badge/%E8%8A%82%E7%82%B9%E7%AB%AF-obrdx%2Foboard--agent-6366f1?style=flat-square&logo=github&logoColor=white" alt="oboard-agent"></a>
 </p>
@@ -76,7 +76,7 @@ oproto sysproxy off
 
 ## 源码构建
 
-需要 Go 1.25 及以上版本（无需 CGO）：
+需要 Go 1.26 及以上版本（无需 CGO）：
 
 ```sh
 go build -o ./bin/oproto ./cmd/oproto
@@ -87,8 +87,8 @@ go test -race ./...
 
 ## 相关文档
 
-- [PROTOCOL.md](PROTOCOL.md) — 线协议格式、握手、记录分片、Full Cone `PacketAddr` 与 Share URI 规范
-- [USAGE.md](USAGE.md) — 完整命令行参数、JSON 配置说明、分流规则、压测与 Go 库接入指南
+- [docs/PROTOCOL.md](docs/PROTOCOL.md) — 线协议格式、握手、记录分片、Full Cone `PacketAddr` 与 Share URI 规范
+- [docs/USAGE.md](docs/USAGE.md) — 完整命令行参数、JSON 配置说明、分流规则、压测与 Go 库接入指南（`github.com/obrdx/OProto/pkg/oproto`）
 
 ## 许可证
 

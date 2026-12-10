@@ -22,7 +22,7 @@ import (
 	"path/filepath"
 	"time"
 
-	oproto "github.com/obrdx/OProto"
+	"github.com/obrdx/OProto/pkg/oproto"
 )
 
 // RunKeygen generates OProto PSK credentials, Share URIs, optional mTLS certs,

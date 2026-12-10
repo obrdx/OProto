@@ -17,7 +17,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	oproto "github.com/obrdx/OProto"
+	"github.com/obrdx/OProto/pkg/oproto"
 	"github.com/obrdx/OProto/internal/relay"
 )
 
