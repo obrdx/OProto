@@ -29,7 +29,7 @@ See [PROTOCOL.md](./PROTOCOL.md) for the wire protocol specification.
 
 ## Build
 
-Requires Go `1.25+` (zero CGO required).
+Requires Go `1.26+` (zero CGO required).
 
 ```bash
 # Build unified bare-core binary (recommended)
